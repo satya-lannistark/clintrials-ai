@@ -1,0 +1,8 @@
+{
+  "candidate": {
+    "id": "SIM-TRIAL-C1",
+    "age_years": 35,
+    "fictional_marker": "alpha"
+  },
+  "use_local_model": false
+}

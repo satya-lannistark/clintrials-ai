@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "trial": "SIM-TRIAL-001",
+  "candidate": "SIM-TRIAL-C1",
+  "status": "needs_review_missing_evidence",
+  "criteria": [
+    {
+      "criterion": "I1",
+      "result": "pass",
+      "evidence_field": "age_years",
+      "evidence_value": 35
+    },
+    {
+      "criterion": "I2",
+      "result": "pass",
+      "evidence_field": "fictional_marker",
+      "evidence_value": "alpha"
+    },
+    {
+      "criterion": "E1",
+      "result": "unknown",
+      "evidence_field": "fictional_conflict",
+      "evidence_value": null
+    }
+  ],
+  "qualification": "Fictional screening demonstration, not trial eligibility"
+}
